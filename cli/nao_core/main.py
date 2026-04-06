@@ -5,7 +5,7 @@ load_dotenv()
 from cyclopts import App  # noqa: E402
 
 from nao_core import __version__  # noqa: E402
-from nao_core.commands import chat, debug, docs, init, sync, test, upgrade  # noqa: E402
+from nao_core.commands import chat, debug, docs, doctor, init, sync, test, upgrade  # noqa: E402
 from nao_core.version import check_for_updates  # noqa: E402
 
 app = App(version=__version__)
@@ -13,6 +13,7 @@ app = App(version=__version__)
 app.command(chat)
 app.command(debug)
 app.command(docs)
+app.command(doctor)
 app.command(init)
 app.command(sync)
 app.command(test)
